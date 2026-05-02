@@ -8,19 +8,19 @@ A custom-built, Python/Scapy-based Network Intrusion Detection System that monit
 
 ## **📌 Table of Contents**
 
- **Overview** 
- **Features**  
- **Lab Architecture**
- **Tech Stack**
- **Installation**
- **Usage**
- **Detection Rules** 
- **Alert Output**  
- **Log Files** 
- **Attack Simulation** 
- **Project Structure**  
- **CVSS Scores**
- **Disclaimer**
+* **Overview** 
+* **Features**  
+* **Lab Architecture**
+* **Tech Stack**
+* **Installation**
+* **Usage**
+* **Detection Rules** 
+* **Alert Output**  
+* **Log Files** 
+* **Attack Simulation** 
+* **Project Structure**  
+* **CVSS Scores**
+* **Disclaimer**
 
 ---
 
