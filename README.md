@@ -52,6 +52,7 @@ All findings were documented in a formal **NIDS assessment Report** with CVSS v3
 
 ## **🏗️ Lab Architecture**
 
+```
 ┌─────────────────────────────────────────────────────┐
 │         VirtualBox Host-Only Network                │
 │              192.168.56.0/24                        │
@@ -70,6 +71,7 @@ All findings were documented in a formal **NIDS assessment Report** with CVSS v3
 │           │  192.168.56.103 │    sniffs all traffic  │
 │           └─────────────────┘                       │
 └─────────────────────────────────────────────────────┘
+```
 
 ---
 
