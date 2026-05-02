@@ -1,0 +1,4 @@
+timestamp,src_ip,dst_ip,threat_type,severity,detail
+2026-05-01 23:22:03,192.168.56.101,192.168.56.102,PORT SCAN DETECTED,HIGH,50 SYN packets in 5s — 38 unique destination ports targeted.
+2026-05-01 23:25:06,192.168.56.101,192.168.56.102,BRUTE FORCE DETECTED — SSH,HIGH,10 connection attempts to SSH (port 22) in 60s.
+2026-05-01 23:34:36,08:00:27:c5:06:86,192.168.56.103,ARP SPOOFING DETECTED,HIGH,"IP 192.168.56.103 previously mapped to MAC 08:00:27:44:dd:84, now claiming MAC 08:00:27:c5:06:86. Possible MITM attack."

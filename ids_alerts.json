@@ -1,0 +1,26 @@
+[
+  {
+    "timestamp": "2026-05-01 23:22:03",
+    "src_ip": "192.168.56.101",
+    "dst_ip": "192.168.56.102",
+    "threat_type": "PORT SCAN DETECTED",
+    "severity": "HIGH",
+    "detail": "50 SYN packets in 5s \u2014 38 unique destination ports targeted."
+  },
+  {
+    "timestamp": "2026-05-01 23:25:06",
+    "src_ip": "192.168.56.101",
+    "dst_ip": "192.168.56.102",
+    "threat_type": "BRUTE FORCE DETECTED \u2014 SSH",
+    "severity": "HIGH",
+    "detail": "10 connection attempts to SSH (port 22) in 60s."
+  },
+  {
+    "timestamp": "2026-05-01 23:34:36",
+    "src_ip": "08:00:27:c5:06:86",
+    "dst_ip": "192.168.56.103",
+    "threat_type": "ARP SPOOFING DETECTED",
+    "severity": "HIGH",
+    "detail": "IP 192.168.56.103 previously mapped to MAC 08:00:27:44:dd:84, now claiming MAC 08:00:27:c5:06:86. Possible MITM attack."
+  }
+]
