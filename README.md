@@ -107,7 +107,7 @@ sudo apt install python3-scapy tshark wireshark \-y
 
 ### **Verify Scapy installation**
 
-python3 \-c "from scapy.all import \*; print('Scapy ready ✓')"
+python3 \-c "from scapy.all import \*; print('Scapy ready')"
 
 ---
 
