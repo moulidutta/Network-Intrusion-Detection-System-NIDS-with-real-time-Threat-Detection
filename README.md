@@ -8,19 +8,19 @@ A custom-built, Python/Scapy-based Network Intrusion Detection System that monit
 
 ## **📌 Table of Contents**
 
-* [Overview](https://claude.ai/chat/99968d2e-cde5-427d-a67b-f73f09a62e78#overview)  
-* [Features](https://claude.ai/chat/99968d2e-cde5-427d-a67b-f73f09a62e78#features)  
-* [Lab Architecture](https://claude.ai/chat/99968d2e-cde5-427d-a67b-f73f09a62e78#lab-architecture)  
-* [Tech Stack](https://claude.ai/chat/99968d2e-cde5-427d-a67b-f73f09a62e78#tech-stack)  
-* [Installation](https://claude.ai/chat/99968d2e-cde5-427d-a67b-f73f09a62e78#installation)  
-* [Usage](https://claude.ai/chat/99968d2e-cde5-427d-a67b-f73f09a62e78#usage)  
-* [Detection Rules](https://claude.ai/chat/99968d2e-cde5-427d-a67b-f73f09a62e78#detection-rules)  
-* [Alert Output](https://claude.ai/chat/99968d2e-cde5-427d-a67b-f73f09a62e78#sample-alert-output)  
-* [Log Files](https://claude.ai/chat/99968d2e-cde5-427d-a67b-f73f09a62e78#log-files)  
-* [Attack Simulation](https://claude.ai/chat/99968d2e-cde5-427d-a67b-f73f09a62e78#attack-simulation)  
-* [Project Structure](https://claude.ai/chat/99968d2e-cde5-427d-a67b-f73f09a62e78#project-structure)  
-* [CVSS Scores](https://claude.ai/chat/99968d2e-cde5-427d-a67b-f73f09a62e78#cvss-scores)  
-* [Disclaimer](https://claude.ai/chat/99968d2e-cde5-427d-a67b-f73f09a62e78#disclaimer)
+* [Overview]  
+* [Features]  
+* [Lab Architecture]
+* [Tech Stack] 
+* [Installation] 
+* [Usage] 
+* [Detection Rules]  
+* [Alert Output]  
+* [Log Files]  
+* [Attack Simulation]  
+* [Project Structure]  
+* [CVSS Scores] 
+* [Disclaimer](
 
 ---
 
