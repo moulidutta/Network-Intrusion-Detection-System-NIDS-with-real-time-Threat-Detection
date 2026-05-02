@@ -15,7 +15,7 @@ A custom-built, Python/Scapy-based Network Intrusion Detection System that monit
 * [Installation](https://claude.ai/chat/99968d2e-cde5-427d-a67b-f73f09a62e78#installation)  
 * [Usage](https://claude.ai/chat/99968d2e-cde5-427d-a67b-f73f09a62e78#usage)  
 * [Detection Rules](https://claude.ai/chat/99968d2e-cde5-427d-a67b-f73f09a62e78#detection-rules)  
-* [Sample Alert Output](https://claude.ai/chat/99968d2e-cde5-427d-a67b-f73f09a62e78#sample-alert-output)  
+* [Alert Output](https://claude.ai/chat/99968d2e-cde5-427d-a67b-f73f09a62e78#sample-alert-output)  
 * [Log Files](https://claude.ai/chat/99968d2e-cde5-427d-a67b-f73f09a62e78#log-files)  
 * [Attack Simulation](https://claude.ai/chat/99968d2e-cde5-427d-a67b-f73f09a62e78#attack-simulation)  
 * [Project Structure](https://claude.ai/chat/99968d2e-cde5-427d-a67b-f73f09a62e78#project-structure)  
@@ -34,7 +34,7 @@ Three attack scenarios were simulated and successfully detected:
 * **ARP Spoofing / MITM** (arpspoof)  
 * **SSH Brute Force** (Hydra \+ rockyou.txt)
 
-All findings were documented in a formal **Vulnerability Assessment Report** with CVSS v3.1 scores.
+All findings were documented in a formal **NIDS assessment Report** with CVSS v3.1 scores.
 
 ---
 
@@ -58,7 +58,7 @@ All findings were documented in a formal **Vulnerability Assessment Report** wit
 │                                                     │  
 │  ┌─────────────────┐    ┌─────────────────┐         │  
 │  │  Kali Linux     │    │  Metasploitable2│         │  
-│  │  (Attacker)     │───▶│  (Victim)       │         │  
+│  │  (Attacker)     │───▶│  (Victim)       │        │  
 │  │  192.168.56.101 │    │  192.168.56.102 │         │  
 │  └─────────────────┘    └─────────────────┘         │  
 │           │                      │                  │  
@@ -66,8 +66,8 @@ All findings were documented in a formal **Vulnerability Assessment Report** wit
 │                      ▼                              │  
 │           ┌─────────────────┐                       │  
 │           │  Kali Linux     │                       │  
-│           │  (IDS Monitor)  │◀── promiscuous mode   │  
-│           │  192.168.56.103 │    sniffs all traffic  │  
+│           │  (IDS Monitor)  │◀── promiscuous mode  │  
+│           │  192.168.56.103 │    sniffs all traffic │  
 │           └─────────────────┘                       │  
 └─────────────────────────────────────────────────────┘
 
@@ -153,6 +153,10 @@ Monitors SYN packets to service ports (SSH/FTP/Telnet/RDP/VNC) per source IP.
 
 Threshold : 10 attempts to service port in 60 seconds  
 ---
+## **📟 Alert Output**
+<img width="1212" height="357" alt="alert ouput" src="https://github.com/user-attachments/assets/86fc1e9d-4c1a-49d5-9911-0609d6fe323b" />
+
+---
 
 ## **📁 Log Files**
 
@@ -160,23 +164,7 @@ The IDS automatically generates two log files:
 
 ### **ids\_alerts.csv**
 
-timestamp,src\_ip,dst\_ip,threat\_type,severity,detail  
-2024-04-01 14:32:01,192.168.56.101,192.168.56.102,PORT SCAN DETECTED,HIGH,...  
-2024-04-01 14:33:15,192.168.56.101,192.168.56.102,BRUTE FORCE DETECTED — SSH,HIGH,...  
-2024-04-01 14:34:02,xx:xx:xx,192.168.56.102,ARP SPOOFING DETECTED,HIGH,...
-
 ### **ids\_alerts.json**
-
-\[  
-  {  
-    "timestamp": "2024-04-01 14:32:01",  
-    "src\_ip": "192.168.56.101",  
-    "dst\_ip": "192.168.56.102",  
-    "threat\_type": "PORT SCAN DETECTED",  
-    "severity": "HIGH",  
-    "detail": "50 SYN packets in 5s — 45 unique destination ports targeted."  
-  }  
-\]
 
 ---
 
@@ -184,8 +172,7 @@ timestamp,src\_ip,dst\_ip,threat\_type,severity,detail
 
 Run these from the **Attacker VM** to test and validate the IDS:
 
-* ### **Port Scan**
-
+* **Port Scan**
 * **ARP Spoof**  
 * **SSH Brute Force**
 
