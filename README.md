@@ -26,7 +26,7 @@ A custom-built, Python/Scapy-based Network Intrusion Detection System that monit
 
 ## **📖 Overview**
 
-This project demonstrates the design, implementation, and validation of a **custom Network IDS** from scratch — without relying on commercial tools like Snort or Suricata. The IDS was deployed on a dedicated monitor VM configured in **promiscuous mode**, capturing all traffic on the virtual network and analyzing it in real time using Python and Scapy.
+This project demonstrates the design, implementation, and validation of a **custom Network IDS** from scratch without relying on commercial tools like Snort or Suricata. The IDS was deployed on a dedicated monitor VM configured in **promiscuous mode**, capturing all traffic on the virtual network and analyzing it in real time using Python and Scapy.
 
 Three attack scenarios were simulated and successfully detected:
 
@@ -58,7 +58,7 @@ All findings were documented in a formal **NIDS assessment Report** with CVSS v3
 │                                                     │  
 │  ┌─────────────────┐    ┌─────────────────┐         │  
 │  │  Kali Linux     │    │  Metasploitable2│         │  
-│  │  (Attacker)     │───▶│  (Victim)       │        │  
+│  │  (Attacker)     │───▶│  (Victim)       │          │  
 │  │  192.168.56.101 │    │  192.168.56.102 │         │  
 │  └─────────────────┘    └─────────────────┘         │  
 │           │                      │                  │  
@@ -66,7 +66,7 @@ All findings were documented in a formal **NIDS assessment Report** with CVSS v3
 │                      ▼                              │  
 │           ┌─────────────────┐                       │  
 │           │  Kali Linux     │                       │  
-│           │  (IDS Monitor)  │◀── promiscuous mode  │  
+│           │  (IDS Monitor)  │◀── promiscuous mode    │  
 │           │  192.168.56.103 │    sniffs all traffic │  
 │           └─────────────────┘                       │  
 └─────────────────────────────────────────────────────┘
